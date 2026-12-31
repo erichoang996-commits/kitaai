@@ -8,7 +8,16 @@
 
 在 Actions 选择 **Publish Kita AI Demo → Run workflow → main → Run workflow**。完成后打开运行记录中的 github-pages 链接。
 
-当前为 V3.0 第 31 版内测。顶部切换官网、工作台与管理端。只使用虚构数据，进度保存在当前浏览器中。真实 AI、WhatsApp、支付和邮件均未接入。仓库只包含单文件 Demo、预览图和发布配置。
+当前为 V3.0 第 32 版内测。顶部切换官网、工作台与管理端。只使用虚构数据，进度保存在当前浏览器中。真实 AI、WhatsApp、支付和邮件均未接入。仓库只包含单文件 Demo、预览图和发布配置。
+
+## 第 32 版体验
+
+1. 进入「工作台 → 知识库 → 文件 → 导入网页正文」。填写示例地址 https://example.invalid/service32 和正文 `Warranty covers cabinet fittings.`，勾选授权，点击「提交审核」再「发布」。
+2. 在「来源回放」选择「保修」，点击「保护此主题」。展开 8/8 可核对七种语言和一条混合查询的来源。
+3. 用相同地址提交 `Cabinet fittings need a receipt.`。此时显示 0/8，「发布」不可用。每条查询右侧的横线表示新版没有命中段落，旧版仍可查。
+4. 用相同地址提交 `Warranty covers cabinet fittings with a receipt.`。确认 8/8 后发布，再展开保修，检查保护已转移至新版本。
+
+<img src="examples/mobile32.png" alt="手机端保修来源回放失败明细" width="328">
 
 ## 第 31 版体验
 
